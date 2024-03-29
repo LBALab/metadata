@@ -121,21 +121,9 @@
       "game": "LBA1",
       "description": "Game voice for text 23"
     },
-    {
-      "type": "creative_labs_audio",
-      "game": "LBA1",
-      "description": "Game voice for text 24"
-    },
-    {
-      "type": "creative_labs_audio",
-      "game": "LBA1",
-      "description": "Game voice for text 25"
-    },
-    {
-      "type": "creative_labs_audio",
-      "game": "LBA1",
-      "description": "Game voice for text 26"
-    },
+    null,
+    null,
+    null,
     null,
     null,
     null,
