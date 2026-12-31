@@ -559,7 +559,7 @@
     {
       "type": "scene",
       "game": "LBA2",
-      "description": "Scene 110: Francos Island, the arrival scene"
+      "description": "Scene 110: Island CX, the arrival scene"
     },
     {
       "type": "scene",
@@ -1019,22 +1019,22 @@
     {
       "type": "scene",
       "game": "LBA2",
-      "description": "Scene 202: Demo Scene - White Leaf Desert, School of Magic"
+      "description": "Scene 202: Demo Scene - Citadel Island, Dome of the Slate"
     },
     {
       "type": "scene",
       "game": "LBA2",
-      "description": "Scene 203: Demo Scene - Citadel Island, Dome of the Slate"
+      "description": "Scene 203: Demo Scene - White Leaf Desert, near Dino-Fly"
     },
     {
       "type": "scene",
       "game": "LBA2",
-      "description": "Scene 204: Demo Scene - White Leaf Desert, arrived with Dino-Fly"
+      "description": "Scene 204: Demo Scene - White Leaf Desert, near Bald Mountain"
     },
     {
       "type": "scene",
       "game": "LBA2",
-      "description": "Scene 205: Demo Scene - Franco Island, harbor"
+      "description": "Scene 205: Demo Scene - Otringal, the space port"
     },
     {
       "type": "scene",
@@ -1044,12 +1044,12 @@
     {
       "type": "scene",
       "game": "LBA2",
-      "description": "Scene 207: Demo Scene - Emerald Moon"
+      "description": "Scene 207: Demo Scene - White Leaf Desert, Temple of Bú"
     },
     {
       "type": "scene",
       "game": "LBA2",
-      "description": "Scene 208: Demo Scene - White Leaf Desert, Temple of Bú"
+      "description": "Scene 208: Demo Scene - Emerald Moon, near circle entrance"
     },
     {
       "type": "scene",
@@ -1059,7 +1059,7 @@
     {
       "type": "scene",
       "game": "LBA2",
-      "description": "Scene 210: Demo Scene - Otringal, Casino"
+      "description": "Scene 210: Demo Scene - Otringal, the bar"
     },
     {
       "type": "scene",
@@ -1099,7 +1099,7 @@
     {
       "type": "scene",
       "game": "LBA2",
-      "description": "Scene 218: Demo Scene - The Dark Monk statue (last)"
+      "description": "Scene 218: Demo Scene - The Dark Monk statue, 3rd scene"
     },
     {
       "type": "scene",
@@ -1114,7 +1114,7 @@
     {
       "type": "scene",
       "game": "LBA2",
-      "description": "Scene 221: Demo Scene - Otringal"
+      "description": "Scene 221: Demo Scene - Island CX, Control tower"
     }
   ]
 }
